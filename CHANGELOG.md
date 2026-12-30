@@ -1,5 +1,12 @@
 # Changelog
 
+## [11.3.2](https://github.com/JorisJonkers-dev/jellyfin/compare/v11.3.1...v11.3.2) (2026-12-30)
+
+
+### Bug Fixes
+
+* **ci:** cancel superseded runs and skip label events ([#42](https://github.com/JorisJonkers-dev/jellyfin/issues/42)) ([dd1d6c6](https://github.com/JorisJonkers-dev/jellyfin/commit/dd1d6c6eb95f08d283bc471f838c97147d67bb20))
+
 ## [11.3.1](https://github.com/JorisJonkers-dev/jellyfin/compare/v11.3.0...v11.3.1) (2026-11-12)
 
 
